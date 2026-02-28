@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neo Portfolio · Apple-like Motion</title>
+    <meta
+      name="description"
+      content="高动效苹果风个人作品集，展示设计、工程与产品思考。"
+    />
+
+    <link
+      rel="preload"
+      href="https://fonts.gstatic.com/s/inter/v19/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7W0Q5n-wU.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+
+    <header class="sticky-header" data-header>
+      <div class="header-inner">
+        <a class="logo-link" href="#" aria-label="主页">NP</a>
+
+        <nav class="main-nav" aria-label="主导航">
+          <a href="#projects">项目</a>
+          <a href="#highlights">亮点</a>
+          <a href="#story">故事</a>
+          <a href="#contact">联系</a>
+        </nav>
+
+        <div class="action-icons" aria-label="功能区">
+          <a href="#" aria-label="搜索">⌕</a>
+          <a href="#" aria-label="收藏">♡</a>
+        </div>
+      </div>
+    </header>
+
+    <nav class="local-navigation" aria-label="作品集分区">
+      <a href="#hero" class="active">概览</a>
+      <a href="#highlights">先刷重点</a>
+      <a href="#projects">精选项目</a>
+      <a href="#ar">AR 预览</a>
+      <a href="#contact">合作方式</a>
+    </nav>
+
+    <main id="main-content">
+      <section class="hero-section" id="hero" aria-label="主视觉区">
+        <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1440&q=80">
+          <source src="https://cdn.coverr.co/videos/coverr-aerial-view-of-city-at-night-1579/1080p.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content animate-target">
+          <p class="eyebrow">个人作品集 · 2026</p>
+          <h1>像 Apple 一样讲述作品价值</h1>
+          <p class="hero-price"><strong>设计 + 开发 + 产品思维，一体化交付</strong></p>
+          <div class="hero-cta-group">
+            <a href="#projects" class="cta-button">查看作品</a>
+            <a href="#contact" class="cta-button ghost">立即联系</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section highlights" id="highlights" aria-label="先刷重点">
+        <div class="section-head animate-target">
+          <h2>先刷重点</h2>
+          <p>围绕品牌体验、交互质量与性能表现打造高转化页面。</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card animate-target" style="--delay: 0s">
+            <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80" alt="设计系统" loading="lazy" />
+            <h3>视觉系统</h3>
+            <p>通过统一设计令牌控制颜色、间距、动效，提升全站一致性。</p>
+          </article>
+          <article class="feature-card animate-target" style="--delay: 0.1s">
+            <img src="https://images.unsplash.com/photo-1523473827532-1d6cc2b3ff83?auto=format&fit=crop&w=600&q=80" alt="性能优化" loading="lazy" />
+            <h3>性能优先</h3>
+            <p>首屏资源预加载、媒体懒加载与动画降级并行，体验更流畅。</p>
+          </article>
+          <article class="feature-card animate-target" style="--delay: 0.2s">
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=600&q=80" alt="交互动效" loading="lazy" />
+            <h3>高动效叙事</h3>
+            <p>Intersection Observer 驱动渐显与上浮，节奏贴合阅读路径。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-label="项目展示">
+        <article class="split-layout layout-left-image animate-target" id="story">
+          <div class="split-media">
+            <img src="https://images.unsplash.com/photo-1517336714739-489689fd1ca8?auto=format&fit=crop&w=1200&q=80" alt="项目界面展示" loading="lazy" />
+          </div>
+          <div class="split-copy">
+            <h2>项目 A：沉浸式品牌首页</h2>
+            <p>以深色背景突出内容主体，通过滚动触发动效强化产品故事表达。</p>
+          </div>
+        </article>
+
+        <article class="split-layout layout-right-image animate-target" id="ar">
+          <div class="split-media">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=80" alt="AR 体验示意" loading="lazy" />
+          </div>
+          <div class="split-copy">
+            <h2>项目 B：AR 产品预览</h2>
+            <p>支持 Safari Quick Look，用户可在真实环境中查看数字模型。</p>
+            <a href="https://developer.apple.com/augmented-reality/quick-look/models/teapot/teapot.usdz" rel="ar" class="ar-preview-link">摆在眼前看看</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <h2>准备一起做点酷的事？</h2>
+      <p>邮箱：hello@neoportfolio.dev</p>
+      <small>© 2026 Neo Portfolio. Inspired by Apple-style interaction patterns.</small>
+    </footer>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
